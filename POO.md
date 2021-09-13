@@ -2,6 +2,7 @@
 ## ¿Qué es la programación orientada a objetos?
 * La programación orientada a objetos es un paradigma de programación que viene a innovar la forma de obtener resultados.
 * Los objetos manipulan los datos de entrada para la obtención de datos de salida más específicos.
+
 (Es una forma especial de programar para acercarnos o expresarnos a lo que es la vida real)
 ## ¿Cuáles son los pilares de la programación orientada a objetos?
 * **Abstracción**: Denota las características esenciales de un objeto donde se capturan sus comportamientos. El proceso de abstracción permite seleccionar las características relevantes dentro de un conjunto e identificar comportamientos comunes para definir nuevos tipos de entidades en el mundo real. La abstracción es clave en el proceso de análisis y diseño orientado a objetos, ya que mediante ella podemos llegar a armar un conjunto de clases que permitan modelar la realidad o el problema que se quiere atacar.
